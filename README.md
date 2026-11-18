@@ -2,7 +2,6 @@
 
 An Xposed module for Telegram (libxposed API 102). Configure it in **Telegram → Settings → Help → Telegram Enhancement Module**.
 
-**Tested:** Telegram 13.1.1, Android 17.
 
 ## Features
 
