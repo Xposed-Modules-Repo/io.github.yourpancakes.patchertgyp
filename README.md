@@ -4,7 +4,7 @@ An Xposed module for Telegram (libxposed API 102). Configure it in **Telegram â†
 
 [Download the latest signed APK](https://github.com/Xposed-Modules-Repo/io.github.yourpancakes.patchertgyp/releases/latest)
 
-**Tested with:** Telegram 13.1.1, 13.2.2, 13.4.4 and 13.5.0 on a Pixel 10 Pro running Android 17. On Telegram 13.5.0, all 21 hooks resolved with both an empty and a populated cache (zero DEX scans on warm start). The settings entry, Hide Stories, and Hide Phone were also checked on a device.
+**Tested with:** Telegram 13.1.1, 13.2.2, 13.4.4 and 13.5.0 on a Pixel 10 Pro running Android 17.
 
 ## Features
 
